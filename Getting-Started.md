@@ -5,3 +5,8 @@ resolvers += "Pettswood on Github" at "https://github.com/agmenc/Pettswood/raw/m
 testFrameworks += new TestFramework("org.pettswood.runners.PettswoodFramework")
 
 
+* Create a test. Use "What is Pettswood?.html" as a starting point.
+* Copy the pettswood.css to the target directory (yes, I know I need to automate that)
+* Write the Concepts to interpret the test. Use the code snippets in "What is Pettswood.html" as a starting point.
+
+
