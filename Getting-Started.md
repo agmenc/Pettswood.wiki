@@ -5,13 +5,9 @@
     resolvers += "Pettswood on Github" at "https://github.com/agmenc/Pettswood/raw/master/releases/"
     
     // Add Pettswood library dependency
-    libraryDependencies ++= Seq(
-        ...
-        "org.pettswood" %% "pettswood" % "0.0.1" withSources(),
-        ...
-    )
+    libraryDependencies += "org.pettswood" %% "pettswood" % "0.0.1" % "test" withSources()
     
-    // Tell sbt that the "test" task should also run Pettswood tests
+    // Tell sbt that the "test" task should run your Pettswood tests
     testFrameworks += new TestFramework("org.pettswood.runners.PettswoodFramework")
     
 ```
