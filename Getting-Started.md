@@ -11,7 +11,7 @@
     testFrameworks += new TestFramework("org.pettswood.runners.PettswoodFramework")
     
 ```
-* Add a config file and Sbt trigger:
+* Add a config file and Sbt trigger in _src/test/scala_:
 ```
     import org.pettswood.runners.SbtIntegrationHook
 
