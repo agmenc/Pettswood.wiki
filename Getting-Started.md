@@ -11,6 +11,12 @@
     testFrameworks += new TestFramework("org.pettswood.runners.PettswoodFramework")
     
 ```
+* Add a config file and Sbt trigger:
+```
+    import org.pettswood.runners.SbtIntegrationHook
+
+    class PettswoodConfig extends SbtIntegrationHook
+```
 * Create a test. Use "What is Pettswood?.html" as a starting point.
 * Copy the pettswood.css to the target directory (yes, I know I need to automate that)
 * Write the Concepts to interpret the test. Use the code snippets in "What is Pettswood.html" as a starting point.
