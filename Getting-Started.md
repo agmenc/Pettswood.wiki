@@ -8,7 +8,7 @@
     libraryDependencies += "org.pettswood" %% "pettswood" % "0.0.1" % "test" withSources()
     
     // Tell sbt that the "test" task should run your Pettswood tests
-    testFrameworks += new TestFramework("org.pettswood.runners.PettswoodFramework")
+    testFrameworks += new TestFramework("org.pettswood.runners.sbt.PettswoodFramework")
     
 ```
 * Add a config file and Sbt trigger in _src/test/scala_:
