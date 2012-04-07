@@ -1,6 +1,8 @@
+# Getting Started
+
 * Modify your build.sbt:
-```
-    
+
+```scala
     // Add my little github repo (I'm still waiting to hear back from scala-tools about hosting ...)
     resolvers += "Pettswood on Github" at "https://github.com/agmenc/Pettswood/raw/master/releases/"
     
@@ -9,14 +11,16 @@
     
     // Tell sbt that the "test" task should run your Pettswood tests
     testFrameworks += new TestFramework("org.pettswood.runners.sbt.PettswoodFramework")
-    
 ```
+
 * Add a config file and Sbt trigger in _src/test/scala_:
+
 ```
     import org.pettswood.runners.SbtIntegrationHook
 
     class PettswoodConfig extends SbtIntegrationHook
 ```
+
 * Create a test: write the Concepts to interpret the test. Use the code snippets in "What is Pettswood.html" as a starting point.
 
 
