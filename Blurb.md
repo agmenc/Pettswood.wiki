@@ -1,5 +1,5 @@
 [Documentation and Guides]: http://agmenc.github.com/Pettswood/index.html
-[Project Wiki]: http://agmenc.github.com/Pettswood/index.html
+[Project Wiki]: https://github.com/agmenc/Pettswood/wiki
 
 ## Pettswood
 
@@ -7,5 +7,5 @@ Pettswood runs executable documentation. It runs *what*? Human-readable specs/te
 
 To understand why and how you might use Pettswood, check out the [Documentation and Guides]
 
-If you have questions that aren't answered in the documentation, or you want to request new features, the [wiki] is the homepage for community involvement.
+If you have questions that aren't answered in the documentation, or you want to request new features, the [Project Wiki] is the homepage for community involvement.
 
