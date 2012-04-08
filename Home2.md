@@ -1,4 +1,3 @@
-
 *Current features*
 
 * Mixins allow explicit inclusion of the desired fixture
