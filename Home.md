@@ -1,21 +1,15 @@
-*Current features*
+[Documentation]: http://agmenc.github.com/Pettswood/index.html
 
-* Mixins allow explicit inclusion of the desired fixture
-* Single and multi-row tables
-* Nested tables (and nested nested tables, etc)
-* Integrates with sbt, using the test-interface. Runs Pettswood tests when you run the "test" task.
+# Pettswood
 
-*Usage*
+[Documentation]
 
-* See https://github.com/agmenc/Pettswood/wiki/Getting-Started
+# The Pettswood Ecosystem
 
-*Planned features* (and volunteers wanted)
+Give Pettswood power-ups by selecting compatible tools from the Pettswood Ecosystem. At the moment, you can pimp your Pettswood experience with:
+ - WYSIWYG
+ - The Calculator theme (CSS)
 
-* Includes, so that snippets of setup/tear-down can be commonalised
-* New Concepts (test fixtures), to help with common tasks (web, DB, etc)
-* Runners for other build environments (Ant, Maven)
-* Examples of flow-style tests
-* IDE integration (IntelliJ, Eclipse)
-* WizzyWig (WYSIWYG) integration, so that tests can be edited in-browser
-* New test creator, using WizzyWig.
-* Other stuff I haven't thought of yet
+The next set of power-ups in the works are:
+ - Boxes and Lines - a set of Concepts for using very simple HTML diagrams to run tests.
+ - Web Whipper - Concepts for web testing  
