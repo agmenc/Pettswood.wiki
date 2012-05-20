@@ -1,9 +1,5 @@
 [Documentation]: http://agmenc.github.com/Pettswood/index.html
 
-# Pettswood
-
-[Documentation]
-
 # The Pettswood Ecosystem
 
 Give Pettswood power-ups by selecting compatible tools from the Pettswood Ecosystem. At the moment, you can pimp your Pettswood experience with:
