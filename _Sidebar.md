@@ -2,7 +2,6 @@
 * [[Installation]]
 * [[Your First Test]]
 * [[Learning Pettswood]]
-    * [[Specs]]
     * [[Concepts]]
     * [[MultiRow Tables]]
     * [[Useful Tools]] - The Pettswood Ecosystem
