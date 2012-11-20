@@ -1,9 +1,9 @@
 * [[Home]]
-* [[Getting Started Guide]]
+* [[Installation]]
+* [[Your First Test]]
 * [[Learning Pettswood]]
     * [[Simple Concepts]]
     * [[MultiRow Tables]]
     * [[Useful Tools]]
     * [[Useful Rules]]
 * [[FAQ]]
-* [[Glossary]] - Key Pettswood Concepts
