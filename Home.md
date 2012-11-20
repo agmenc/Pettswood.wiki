@@ -8,7 +8,7 @@
 <table>
     <tbody>
     <tr class="fixture">
-        <td colspan="4">Address Validation Rules</td>
+        <td colspan="3">Address Validation Rules</td>
     </tr>
     <tr class="names">
         <td>Name</td>
