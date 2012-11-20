@@ -2,6 +2,7 @@
 * [[Installation]]
 * [[Your First Test]]
 * [[Learning Pettswood]]
+    * [[Basics]]
     * [[Concepts]]
         * [[Probes]]
         * [[Mixins]]

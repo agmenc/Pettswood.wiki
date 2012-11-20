@@ -1,4 +1,3 @@
-
 [[Concepts#Mixins]]
 
 <table id="wiki-rightbar">
