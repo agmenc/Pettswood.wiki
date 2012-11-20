@@ -5,15 +5,17 @@ Specs are expressed as tables in HTML files. When they are executed, colour is u
 
 ### Anatomy of a Spec
 
-<div id="wiki-rightbar">
-<table>
+<table id="wiki-rightbar">
 <tr>
 <td>mixins</td>
 <td>UserAdmin</td>
 <td>Database</td>
 </tr>
 </table>
-</div>
+
+
+***
+
 
 <table>
     <tbody>
