@@ -2,6 +2,4 @@ When you write code to tell Pettswood how to examine your domain, you are writin
 
 A single Concept may allow you to parse several types of HTML table.
 
-### Mixins - libraries of Concepts
-A **Mixin** groups together similar Concepts. You might group by domain ("TradeWorkflow") or layer ("Caching").
 
