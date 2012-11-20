@@ -1,9 +1,8 @@
 [Pettswood]: https://github.com/agmenc/pettswood#readme
+[Hand-wavy explanation]: http://agmenc.github.com/Pettswood/index.html
 
 ### What is *Pettswood*?
-*Pettswood* runs executable documentation: human-readable specs written by users, that run against your code as tests. These tests are expressed in HTML and viewed in a web browser
-
-**A test users can understand:**
+*Pettswood* runs executable documentation: human-readable specs written by users, that run against your code as tests. These tests are expressed in HTML and viewed in a web browser. Here's an example:
 
 <table>
     <tbody>
@@ -37,12 +36,4 @@
     </tbody>
 </table>
 
-### Why use it?
-* So that non-coders can write specs for you, in a language they understand.
-* Writing specs collaboratively unifies the language and understanding of developers and stakeholders.
-* Specs are executed, so they encourage only good, clear requirements from the stakeholders.
-* A spec is run as a test, so it must be kept up-to-date to pass. This "living documentation" will never become stale.
-* ... and all the usual reasons you might want tests.
-
-### Why not?
-* If your audience are coders, using the same language, just use code.
+### For bright colours and nice diagrams, see the [Hand-wavy explanation]
