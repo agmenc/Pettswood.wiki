@@ -4,10 +4,11 @@
 *Pettswood* runs executable documentation: human-readable specs written by users, that run against your code as tests.
 
 **A test users can understand**
+
 <table>
     <tbody>
     <tr class="fixture">
-        <td colspan="4">User Data</td>
+        <td colspan="4">Address Validation Rules</td>
     </tr>
     <tr class="names">
         <td>Name</td>
