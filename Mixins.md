@@ -1,0 +1,1 @@
+A **Mixin** groups together similar Concepts. You might group by domain ("TradeWorkflow") or layer ("Caching").
