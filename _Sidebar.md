@@ -3,6 +3,8 @@
 * [[Your First Test]]
 * [[Learning Pettswood]]
     * [[Concepts]]
+        * [[Probes]]
+        * [[Mixins]]
     * [[MultiRow Tables]]
     * [[Results]]
     * [[Useful Tools]] - The Pettswood Ecosystem
