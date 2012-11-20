@@ -5,6 +5,10 @@ Specs are expressed as tables in HTML files. When they are executed, colour is u
 
 ### Anatomy of a Spec
 
+***
+
+[[Concepts#Mixins]]
+
 <table id="wiki-rightbar">
 <tr>
 <td>mixins</td>
@@ -16,6 +20,18 @@ Specs are expressed as tables in HTML files. When they are executed, colour is u
 
 ***
 
+Simple [[Concepts]]
+
+<table>
+<tr>
+<td>login as</td>
+<td>user administrator</td>
+</tr>
+</table>
+
+***
+
+[[MultiRow Tables]]
 
 <table>
     <tbody>
@@ -48,3 +64,9 @@ Specs are expressed as tables in HTML files. When they are executed, colour is u
     </tr>
     </tbody>
 </table>
+
+***
+
+[[Results]]
+
+<table><tbody><tr><td class="Setup">Results:</td><td class="Fail">Pass: 5 Fail: 1 Setup: 28 Exception: 10</td></tr></tbody></table>
