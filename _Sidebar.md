@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Installation]]
 * [[Your First Test]]
-* [[Learning Pettswood]]
+* [[Anatomy of a spec]]
     * [[Basics]]
     * [[Concepts]]
         * [[Probes]]
