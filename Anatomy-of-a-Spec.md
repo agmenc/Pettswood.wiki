@@ -1,5 +1,4 @@
 [[Mixins]]
-
 <table id="wiki-rightbar">
 <tr>
 <td>mixins</td>
@@ -7,8 +6,6 @@
 <td>Database</td>
 </tr>
 </table>
-
-
 ***
 
 Simple [[Concepts]]
