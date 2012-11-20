@@ -5,6 +5,8 @@ Specs are expressed as tables in HTML files. When they are executed, colour is u
 
 ### Anatomy of a Spec
 
-<div id="wiki-rightbar" style="border: thick solid green" class="gollum-markdown-content readability-sidebar">
-stuff
-</div>
+<table id="wiki-rightbar" style="border: thick solid green" class="gollum-markdown-content readability-sidebar">
+<tr>
+<td>stuff</td>
+</tr>
+</table>
