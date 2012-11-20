@@ -1,9 +1,9 @@
 [Pettswood]: https://github.com/agmenc/pettswood#readme
 
 ### What is *Pettswood*?
-*Pettswood* runs executable documentation: human-readable specs written by users, that run against your code as tests.
+*Pettswood* runs executable documentation: human-readable specs written by users, that run against your code as tests. These tests are expressed in HTML and viewed in a web browser
 
-**A test users can understand**
+**A test users can understand:**
 
 <table>
     <tbody>
