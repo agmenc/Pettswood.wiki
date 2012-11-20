@@ -3,29 +3,35 @@
 ### What is *Pettswood*?
 *Pettswood* runs executable documentation: human-readable specs written by users, that run against your code as tests.
 
-<iframe src="http://www.google.co.uk"/>
+**A test users can understand**
 <table>
     <tbody>
     <tr class="fixture">
-        <td colspan="4">Maths</td>
+        <td colspan="4">User Data</td>
     </tr>
     <tr class="names">
-        <td>a</td>
-        <td>f</td>
-        <td>b</td>
-        <td>=</td>
+        <td>Name</td>
+        <td>Age</td>
+        <td>Postcode</td>
+        <td>Errors</td>
     </tr>
     <tr>
-        <td>7</td>
-        <td>+</td>
-        <td>6</td>
-        <td>13</td>
+        <td>Bob</td>
+        <td>27</td>
+        <td>NW1 6JY</td>
+        <td>N/A</td>
     </tr>
     <tr>
-        <td>8</td>
-        <td>-</td>
-        <td>5</td>
-        <td>3</td>
+        <td>Sue</td>
+        <td>-5</td>
+        <td>SE16 3RE</td>
+        <td>Invalid age: -5</td>
+    </tr>
+    <tr>
+        <td>Fred</td>
+        <td>31</td>
+        <td>gorilla</td>
+        <td>Invalid postcode: gorilla</td>
     </tr>
     </tbody>
 </table>
