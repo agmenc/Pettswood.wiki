@@ -1,7 +1,7 @@
 * [[Home]]
 * [[Installation]]
 * [[Your First Test]]
-* [[Anatomy of a spec]]
+* [[Anatomy of a Spec]]
     * [[Basics]]
     * [[Concepts]]
         * [[Probes]]

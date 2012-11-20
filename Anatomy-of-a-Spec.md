@@ -1,4 +1,4 @@
-[[Concepts#Mixins]]
+[[Mixins]]
 
 <table id="wiki-rightbar">
 <tr>
