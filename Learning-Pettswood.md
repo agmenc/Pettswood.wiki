@@ -5,3 +5,6 @@ Specs are expressed as tables in HTML files. When they are executed, colour is u
 
 ### Anatomy of a Spec
 
+<div style="border: thick solid green">
+stuff
+</div>
