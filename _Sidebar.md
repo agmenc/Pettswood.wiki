@@ -4,6 +4,6 @@
 * [[Learning Pettswood]]
     * [[Simple Concepts]]
     * [[MultiRow Tables]]
-    * [[Useful Tools]]
+    * [[Useful Tools]] - The Pettswood Ecosystem
     * [[Useful Rules]]
 * [[FAQ]]
