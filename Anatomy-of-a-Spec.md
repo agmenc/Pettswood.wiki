@@ -7,7 +7,6 @@
 </tr>
 </table>
 ***
-
 Simple [[Concepts]]
 
 <table>
@@ -16,8 +15,6 @@ Simple [[Concepts]]
 <td>user administrator</td>
 </tr>
 </table>
-
-***
 
 [[MultiRow Tables]]
 
@@ -52,8 +49,6 @@ Simple [[Concepts]]
     </tr>
     </tbody>
 </table>
-
-***
 
 [[Results]]
 
