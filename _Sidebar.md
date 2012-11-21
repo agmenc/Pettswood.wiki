@@ -6,7 +6,7 @@
     * [[Concepts]]
         * [[Probes]]
         * [[Mixins]]
-    * [[MultiRow Tables]]
+    * [[Multi row tables]]
     * [[Results]]
     * [[Useful Tools]] - The Pettswood Ecosystem
     * [[Useful Rules]]

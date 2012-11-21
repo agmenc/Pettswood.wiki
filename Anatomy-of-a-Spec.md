@@ -15,7 +15,7 @@ Simple [[Concepts]]
 </tr>
 </table>
 
-[[MultiRow Tables]]
+[[Multi row tables]]
 
 <table>
     <tbody>
