@@ -6,7 +6,7 @@
 </tr>
 </table>
 <br/>
-Simple [[Concepts]]
+Simple **[[Concepts]]**
 
 <table>
 <tr>
