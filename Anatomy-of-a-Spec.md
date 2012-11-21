@@ -1,12 +1,11 @@
-[[Mixins]]
 <table id="wiki-rightbar">
 <tr>
-<td>mixins</td>
+<td>[[Mixins]]</td>
 <td>UserAdmin</td>
 <td>Database</td>
 </tr>
 </table>
-***
+<br/>
 Simple [[Concepts]]
 
 <table>
