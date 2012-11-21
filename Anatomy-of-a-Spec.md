@@ -50,5 +50,4 @@ Simple [[Concepts]]
 </table>
 
 [[Results]]
-
 <table><tbody><tr><td class="Setup">Results:</td><td class="Fail">Pass: 5 Fail: 1 Setup: 28 Exception: 10</td></tr></tbody></table>
