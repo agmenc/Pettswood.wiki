@@ -1,6 +1,6 @@
 <table id="wiki-rightbar">
 <tr>
-<td>[[Mixins]]</td>
+<td><b>[[Mixins]]</b></td>
 <td>UserAdmin</td>
 <td>Database</td>
 </tr>
