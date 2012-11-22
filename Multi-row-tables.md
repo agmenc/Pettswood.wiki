@@ -2,6 +2,16 @@
 
 Avoid imperative do-this-then-do-that tests. Use the graphical layout of tables to represent permutations and combinations that are meaningful to the business. For example, rather than writing a separate test case for each workflow scenario in a trading system, capture all the scenarios in one table.
 
+**Makes sense to a coder** (but still messy)
+'''scala
+'''
+
+**Verbosity gone mad**
+Insert tables here
+
+**Simple and powerful**
+Insert table here
+
 Benefits:
 * The business can compare behaviours more easily when they are displayed graphically
 * Behaviours can be analysed logically. For example, we can apply tools such as truth tables and [Karnaugh Maps], more commonly used to design digital circuitry. 
