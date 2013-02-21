@@ -1,7 +1,7 @@
 ### Add the library and test framework
 
 ```scala
-libraryDependencies += "org.pettswood" %% "pettswood" % "0.0.14" % "test" withSources()
+libraryDependencies += "com.github.agmenc" %% "pettswood" % "0.0.14" % "test" withSources()
 
 testFrameworks += new TestFramework("org.pettswood.runners.sbt.PettswoodFramework")
 ```
