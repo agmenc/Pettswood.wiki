@@ -47,7 +47,7 @@ class HelloWorld extends Concept {
 }
 ```
 
-A *mixin* is a library of concepts:
+A *mixin* is a library of concepts (put this in the root package):
 
 ```scala
 import org.pettswood.specification.concepts.HelloWorld
