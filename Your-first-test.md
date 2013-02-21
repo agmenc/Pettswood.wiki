@@ -15,8 +15,8 @@ Copy this into [project root]/src/test/resources/MyFirstTest.html:
 <head>
     <title>My First Pettswood Test</title>
     <link rel="stylesheet" type="text/css" href="css/pettswood.css"/>
-    <script type="text/javascript" src="javascript/jquery-1.7.2.min.js"></script>
-    <script type="text/javascript" src="javascript/pettswood.js"></script>
+    <script type="text/javascript" src="javascript/jquery-1.7.2.min.js">&nbsp;</script>
+    <script type="text/javascript" src="javascript/pettswood.js">&nbsp;</script>
 </head>
 <body>
 <h1>My First Pettswood Test</h1>
