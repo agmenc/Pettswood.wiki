@@ -2,13 +2,16 @@
 Make column handler in MultiRow a PartialFunction, so that we can combine and extend them more easily.
 
 ## 0.0.14
-Build against Scala 2.10 only
+Publish against Scala 2.10 only
 
 ## 0.0.13
+Cross-publish against 2.9.1, 2.9.2 and 2.10
 
 ## 0.0.12
+Fix bug that stopped nested tables from mixing well with non-nested columns.
 
 ## 0.0.11
+Stop using SNAPSHOTS for releases. 
 
 ## 0.0.10
 Users can specify mixin packages, by overriding or adding to PettswoodConfig.mixinPackages
