@@ -11,3 +11,4 @@
     * [[Useful Tools]] - The Pettswood Ecosystem
     * [[Useful Rules]]
 * [[FAQ]]
+* [[Release Notes]]
